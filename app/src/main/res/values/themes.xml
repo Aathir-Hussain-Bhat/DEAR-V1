@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.DEAR" parent="android:Theme.Material.NoActionBar" />
+</resources>
